@@ -106,7 +106,7 @@ Use this section as the working source of truth. If a price isn't documented her
 | 35mm negatives (film strips only — NOT 120, 110, or sheet film) | $0.35 each, flat |
 | Minimum order | $50 (any combination of photos, slides, negatives) |
 | Slideshow service | Upsell offering — quoted individually |
-| USB delivery | $20 |
+| USB delivery | $10 (Dan, 2026-11-18) |
 | Cloud delivery | Free |
 | Turnaround | 5–10 days, ~7 day average |
 

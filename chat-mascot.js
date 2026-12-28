@@ -81,7 +81,7 @@ var PSS_FAQ = [
   },
   {
     "q": "What does USB delivery cost?",
-    "a": "USB delivery is $20 (we provide the drive). You can also bring your own USB and we'll load it for free. Cloud delivery is always free.",
+    "a": "USB delivery is $10 (we provide the drive). You can also bring your own USB and we'll load it for free. Cloud delivery is always free.",
     "k": [
       "usb cost",
       "usb price",
@@ -126,7 +126,7 @@ var PSS_FAQ = [
   },
   {
     "q": "Are there hidden fees?",
-    "a": "Photo prints: 1–1,000 are $0.20 each; 1,001–2,000 are $0.18; 2,001 or more are $0.15. One rate applies to all photo prints in the order. 35mm slides and 35mm negatives are $0.35 each. The $50 minimum applies to the combined order. Cloud delivery and a second enhanced copy are included; USB is $20. Album work, pickup, and shipping are confirmed separately before work begins.",
+    "a": "Photo prints: 1–1,000 are $0.20 each; 1,001–2,000 are $0.18; 2,001 or more are $0.15. One rate applies to all photo prints in the order. 35mm slides and 35mm negatives are $0.35 each. The $50 minimum applies to the combined order. Cloud delivery and a second enhanced copy are included; USB is $10. Album work, pickup, and shipping are confirmed separately before work begins.",
     "k": [
       "hidden fees",
       "extra fees",
@@ -767,7 +767,7 @@ var PSS_FAQ = [
   },
   {
     "q": "How will I get my digital photos?",
-    "a": "Two options, combinable. Cloud delivery is free — a private link active for about a month so you can download at your pace. USB delivery is $20 (we provide it) — or bring your own and we'll load it free.",
+    "a": "Two options, combinable. Cloud delivery is free — a private link active for about a month so you can download at your pace. USB delivery is $10 (we provide it) — or bring your own and we'll load it free.",
     "k": [
       "delivery",
       "receive",
@@ -1862,7 +1862,7 @@ var PSS_FAQ = [
   },
   {
     "q": "Can you put my photos on an external hard drive?",
-    "a": "Free cloud delivery and optional $20 USB delivery are available. If you want to use your own drive, ask Dan to confirm compatibility and arrangements.",
+    "a": "Free cloud delivery and optional $10 USB delivery are available. If you want to use your own drive, ask Dan to confirm compatibility and arrangements.",
     "k": [
       "external hard drive",
       "hard drive",
@@ -2498,14 +2498,14 @@ var PSS_SYN = [
   ]
 ];
 var PSS_FALLBACK = {
-  "pricing": "Photo prints: 1–1,000 are $0.20 each; 1,001–2,000 are $0.18; 2,001 or more are $0.15. One rate applies to all photo prints in the order. 35mm slides and 35mm negatives are $0.35 each. The $50 minimum applies to the combined order. Cloud delivery and a second enhanced copy are included; USB is $20.",
+  "pricing": "Photo prints: 1–1,000 are $0.20 each; 1,001–2,000 are $0.18; 2,001 or more are $0.15. One rate applies to all photo prints in the order. 35mm slides and 35mm negatives are $0.35 each. The $50 minimum applies to the combined order. Cloud delivery and a second enhanced copy are included; USB is $10.",
   "services": "Here's what we scan: loose photo prints (up to 8.5 × 11), Polaroids, 35mm slides (any mount), and 35mm negatives (film strips). We can also work from albums for an extra fee. We don't scan 120, 110, or sheet film — see the DIY Tools section for a home scanner. What were you wondering about?",
   "timing": "Most projects take 5–10 days; shipping adds time. Tell Dan any deadline before booking.",
   "pickup": "Local pickup and drop-off are available by appointment in the Hamburg/Buffalo area. Text Dan at 716-713-6537 with your town to confirm availability and any pickup cost before booking.",
   "shipping": "Mail-in projects are welcome from anywhere in the U.S. Contact Dan before shipping to confirm the project, packing instructions, and shipping and return costs. Your originals are returned after scanning.",
   "prep": "Loose photos are fastest and most affordable. Album removal and hand-scanning can add labor. Stuck photos and extra-large albums need an individual estimate. Do not force photos off a page. Send Dan a photo of your albums for a quote before work begins.",
   "quality": "Photo prints are scanned at 600 DPI. You receive the scan and a second automatically enhanced copy. Results depend on the original. Ask Dan to confirm resolution or format needs for slides, negatives, or special projects.",
-  "delivery": "Two options, fine to combine: free cloud delivery (private link, active about a month) or $20 USB drive. You can also bring your own USB and we'll load it for free.",
+  "delivery": "Two options, fine to combine: free cloud delivery (private link, active about a month) or $10 USB drive. You can also bring your own USB and we'll load it for free.",
   "slideshow": "We do custom slideshows — birthdays, memorials, anniversaries, military tributes, weddings, retirements. Each one is quoted individually. Text Dan at 716-713-6537 with the occasion and a rough photo count.",
   "payment": "We accept cash, major credit/debit cards, PayPal, Venmo, and Zelle. Payment is after scanning, before mail-in shipments go back.",
   "video": "We don't do video tapes in-house, but two options: a home USB capture device (https://amzn.to/3MxCSda) or a mail-in transfer service (https://amzn.to/48z8PdG) that handles VHS, Hi8, Video8, 8mm, VHS-C, and MiniDV.",
