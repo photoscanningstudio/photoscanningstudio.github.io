@@ -2602,7 +2602,22 @@ var PSS_SUGGEST_BY_CAT = {
   function pssTok(s){return pssNorm(s).split(' ').filter(function(t){return t&&t.length>1&&!PSS_STOP.has(t);}).map(pssStem);}
   function pssExpand(tokens){var out=new Set(tokens);for(var i=0;i<PSS_SYN.length;i++){var grpStems=PSS_SYN[i].map(function(g){return pssStem(pssNorm(g));});var hit=false;for(var k=0;k<grpStems.length;k++){if(out.has(grpStems[k])){hit=true;break;}}if(hit){for(var k=0;k<grpStems.length;k++)out.add(grpStems[k]);}}return out;}
   function pssScore(qTokens,qPhrase,faq){var qN=pssNorm(faq.q||"");var kArr=faq.k||[];var kN=pssNorm(kArr.join(" "));var qSet=pssExpand(qTokens);var conceptByToken={};for(var i=0;i<qTokens.length;i++){conceptByToken[qTokens[i]]=pssExpand([qTokens[i]]);}var satisfied=new Set();for(var i=0;i<kArr.length;i++){var kt=pssTok(kArr[i]);if(!kt.length)continue;var allMatch=true;for(var j=0;j<kt.length;j++){if(!qSet.has(kt[j])){allMatch=false;break;}}if(!allMatch)continue;for(var q=0;q<qTokens.length;q++){var qt=qTokens[q];if(satisfied.has(qt))continue;var concept=conceptByToken[qt];for(var m=0;m<kt.length;m++){if(concept.has(kt[m])){satisfied.add(qt);break;}}}}var kwHits=satisfied.size;var qNSet=new Set(pssTok(qN));var qNHits=0;qSet.forEach(function(t){if(qNSet.has(t))qNHits++;});var bonus=0;if(qPhrase.length>=4){if(qN===qPhrase)bonus+=50;else if(qN.includes(qPhrase))bonus+=20;if(kN.includes(qPhrase))bonus+=15;}for(var i=0;i<qTokens.length-1;i++){var phrase=qTokens[i]+' '+qTokens[i+1];if(qN.includes(phrase))bonus+=6;if(kN.includes(phrase))bonus+=4;}return kwHits*10+qNHits*3+bonus;}
-  function pssFindAnswer(input){var qPhrase=pssNorm(input);if(!qPhrase)return null;for(var i=0;i<PSS_FAQ.length;i++){var f=PSS_FAQ[i];if(pssNorm(f.q)===qPhrase)return f;var ks=f.k||[];for(var j=0;j<ks.length;j++){if(pssNorm(ks[j])===qPhrase)return f;}}var qTokens=pssTok(input);if(!qTokens.length){var pBest={score:0,item:null};for(var i=0;i<PSS_FAQ.length;i++){var f=PSS_FAQ[i];var qN=pssNorm(f.q);var kN=pssNorm((f.k||[]).join(" "));if(qN.includes(qPhrase)&&20>pBest.score)pBest={score:20,item:f};if(kN.includes(qPhrase)&&18>pBest.score)pBest={score:18,item:f};}return pBest.item;}var best={score:0,item:null};for(var i=0;i<PSS_FAQ.length;i++){var s=pssScore(qTokens,qPhrase,PSS_FAQ[i]);if(s>best.score)best={score:s,item:PSS_FAQ[i]};}var threshold=qTokens.length<=2?5:9;if(best.score>=threshold)return best.item;var catScore={};for(var i=0;i<PSS_FAQ.length;i++){var f=PSS_FAQ[i];if(!f.cat)continue;var s=pssScore(qTokens,qPhrase,f);if(s>0)catScore[f.cat]=(catScore[f.cat]||0)+s;}var bestCat=null,bestCatScore=0;for(var c in catScore){if(catScore[c]>bestCatScore){bestCat=c;bestCatScore=catScore[c];}}if(bestCat&&PSS_FALLBACK[bestCat]&&bestCatScore>=3){return {a:PSS_FALLBACK[bestCat],cat:bestCat,_fallback:true};}return null;}
+  function pssOrderNotice() {
+    const notice = document.querySelector('.pss-intake[data-jan18]');
+    return notice && notice.querySelector('strong').textContent;
+  }
+  function pssFindAnswer(input) {
+    const match = pssRegularAnswer(input);
+    const notice = pssOrderNotice();
+    if (notice && match && /^(?:What file format do you deliver|Can I send you photos from my phone)\?$/i.test(match.q) && !/\b(?:today|tomorrow|when|order|ship)\b/i.test(input)) return match;
+    if (notice && match && match.cat === 'pricing' && /\b(?:minimum|cost|price|pricing|how much)\b/i.test(input)) return match;
+    if (notice && (/\b(?:orders?|resume|reopen|accepting|taking|open\w*|available|availability|appointments?|visit\w*|schedule\w*|book\w*|bring|drop|pick|mail(?:ed|ing)?|ship\w*|rush|deadline|today|tomorrow|walk.in|come by|stop by|turnaround|hours)\b/i.test(input)
+        || (match && ['location','timing','pickup','shipping'].includes(match.cat)))) {
+      return {q:'Order availability',cat:'timing',a:notice+' Please wait until then to ship originals or arrange a pickup or drop-off. Confirm with Dan before mailing. For questions or an existing order, text Dan at 716-713-6537.'};
+    }
+    return match;
+  }
+  function pssRegularAnswer(input){var qPhrase=pssNorm(input);if(!qPhrase)return null;for(var i=0;i<PSS_FAQ.length;i++){var f=PSS_FAQ[i];if(pssNorm(f.q)===qPhrase)return f;var ks=f.k||[];for(var j=0;j<ks.length;j++){if(pssNorm(ks[j])===qPhrase)return f;}}var qTokens=pssTok(input);if(!qTokens.length){var pBest={score:0,item:null};for(var i=0;i<PSS_FAQ.length;i++){var f=PSS_FAQ[i];var qN=pssNorm(f.q);var kN=pssNorm((f.k||[]).join(" "));if(qN.includes(qPhrase)&&20>pBest.score)pBest={score:20,item:f};if(kN.includes(qPhrase)&&18>pBest.score)pBest={score:18,item:f};}return pBest.item;}var best={score:0,item:null};for(var i=0;i<PSS_FAQ.length;i++){var s=pssScore(qTokens,qPhrase,PSS_FAQ[i]);if(s>best.score)best={score:s,item:PSS_FAQ[i]};}var threshold=qTokens.length<=2?5:9;if(best.score>=threshold)return best.item;var catScore={};for(var i=0;i<PSS_FAQ.length;i++){var f=PSS_FAQ[i];if(!f.cat)continue;var s=pssScore(qTokens,qPhrase,f);if(s>0)catScore[f.cat]=(catScore[f.cat]||0)+s;}var bestCat=null,bestCatScore=0;for(var c in catScore){if(catScore[c]>bestCatScore){bestCat=c;bestCatScore=catScore[c];}}if(bestCat&&PSS_FALLBACK[bestCat]&&bestCatScore>=3){return {a:PSS_FALLBACK[bestCat],cat:bestCat,_fallback:true};}return null;}
 
 // Native dialog provides focus containment, Escape closing and background isolation.
 (function () {
@@ -2653,6 +2668,13 @@ var PSS_SUGGEST_BY_CAT = {
   dialog.setAttribute('aria-labelledby', 'pssTitle');
   dialog.innerHTML = '<div class="pss-chat-header"><strong id="pssTitle">Photo Scanning Q&amp;A</strong><button id="pssClose" type="button" aria-label="Close chat" title="Close">&times;</button></div><div class="pss-chat-body ph-no-capture" id="pssBody" role="log" aria-live="polite" aria-label="Question and answer history"><div class="pss-bubble bot">This is an automated guide. Ask about scanning, prices, albums, or delivery. For a personal quote, <a href="sms:+17167136537">text Dan</a>.</div></div><div id="pssSuggest" class="pss-suggest"></div><form class="pss-chat-footer" id="pssChatForm"><input class="pss-input" id="pssInput" aria-label="Your question" placeholder="Type your question…" autocomplete="off" required maxlength="500" /><button class="pss-send" type="submit">Ask</button></form><div class="pss-chat-links"><button class="pss-chat-done" id="pssRestore" type="button" hidden>Show full-size helper</button><button class="pss-chat-done" id="pssDone" type="button">Close chat &times;</button></div>';
   document.body.append(widget, dialog);
+  if (pssOrderNotice()) {
+    const reminder = document.createElement('div');
+    reminder.className = 'pss-bubble bot';
+    reminder.dataset.jan18 = '';
+    reminder.textContent = pssOrderNotice() + ' Questions are welcome now.';
+    dialog.querySelector('#pssBody').prepend(reminder);
+  }
   const motion = typeof window.matchMedia === 'function' ? window.matchMedia('(prefers-reduced-motion: reduce)') : {matches:false};
   let hovered = false, focused = false, ready = false;
   let activeFrame = 0, poseIndex = 0, busy = false;

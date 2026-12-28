@@ -1,0 +1,16 @@
+/* Winter order availability. Scoped to avoid changing existing templates. */
+.pss-intake {
+  background:#fff2d9;
+  color:#472a17;
+  border-bottom:1px solid #d5b284;
+  padding:14px 18px;
+  text-align:center;
+  font:normal 16px/1.45 system-ui,sans-serif;
+  text-wrap:balance;
+}
+.pss-intake strong {display:block;font-size:1.17em;color:#553114;margin-bottom:3px}
+.pss-intake a {color:#71380c;text-decoration:underline;text-underline-offset:3px;font-weight:650}
+.pss-intake a:focus-visible {outline:3px solid #73421a;outline-offset:2px}
+.pss-intake time {color:inherit;font:inherit}
+.pss-intake-note {display:block;margin:12px 0;padding:10px 14px;border-left:4px solid #ad692b;background:#fff3de;color:#432712;font:normal 16px/1.5 system-ui,sans-serif}
+@media(max-width:540px){.pss-intake{padding:12px 14px}.pss-intake strong{font-size:17px}}
