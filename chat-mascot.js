@@ -2,7 +2,7 @@
 var PSS_FAQ = [
   {
     "q": "How much does photo scanning cost?",
-    "a": "Photo prints are tiered: 1–1000 are $0.20 each, 1001–2000 are $0.18 each, 2001 or more are $0.15 each. 35mm slides and 35mm negatives are $0.35 each flat. There's a $50 minimum on any combined order, and photo-print scans include a free enhanced copy.",
+    "a": "The first 1,000 prints are $0.25 each, the next 1,000 are $0.23 each, and each print over 2,000 is $0.20. For example, 1,000 prints cost $250 and 2,500 cost $580. 35mm slides and 35mm negative frames are $0.45 each flat. There's a $50 minimum on any combined order, and photo-print scans include a free enhanced copy.",
     "k": [
       "cost",
       "price",
@@ -19,7 +19,7 @@ var PSS_FAQ = [
   },
   {
     "q": "How much for 35mm slides?",
-    "a": "35mm slides are $0.35 each, whether they're cardboard or plastic mounted. We don't scan 120, 110, or sheet film — only 35mm. The $50 order minimum applies.",
+    "a": "35mm slides are $0.45 each, whether they're cardboard or plastic mounted. We don't scan 120, 110, or sheet film — only 35mm. The $50 order minimum applies.",
     "k": [
       "slide cost",
       "slide price",
@@ -35,7 +35,7 @@ var PSS_FAQ = [
   },
   {
     "q": "How much for negatives?",
-    "a": "35mm negatives (film strips) are $0.35 each. We only do 35mm — not 120, 110, or sheet film. The $50 order minimum applies.",
+    "a": "Each individual picture on a 35mm negative strip is $0.45. Count frames, not strips. We only do 35mm — not 120, 110, or sheet film. The $50 order minimum applies.",
     "k": [
       "negative cost",
       "negatives cost",
@@ -126,7 +126,7 @@ var PSS_FAQ = [
   },
   {
     "q": "Are there hidden fees?",
-    "a": "Photo prints: 1–1,000 are $0.20 each; 1,001–2,000 are $0.18; 2,001 or more are $0.15. One rate applies to all photo prints in the order. 35mm slides and 35mm negatives are $0.35 each. The $50 minimum applies to the combined order. Cloud delivery and a second enhanced copy are included; USB is $10. Album work, pickup, and shipping are confirmed separately before work begins.",
+    "a": "The first 1,000 prints are $0.25 each, the next 1,000 are $0.23 each, and each print over 2,000 is $0.20. For example, 1,000 prints cost $250 and 2,500 cost $580. 35mm slides and 35mm negative frames are $0.45 each. The $50 minimum applies to the combined order. Cloud delivery is free and printed photos include a second enhanced copy; USB is $10. Album work, pickup, and shipping are confirmed separately before work begins.",
     "k": [
       "hidden fees",
       "extra fees",
@@ -196,7 +196,7 @@ var PSS_FAQ = [
   },
   {
     "q": "Do you scan slides?",
-    "a": "Yes! 35mm slides (cardboard or plastic mounted) at $0.35 each, with a $50 order minimum. We don't scan 120, 110, or sheet film — only 35mm.",
+    "a": "Yes! 35mm slides (cardboard or plastic mounted) at $0.45 each, with a $50 order minimum. We don't scan 120, 110, or sheet film — only 35mm.",
     "k": [
       "scan slides",
       "slide scanning",
@@ -211,7 +211,7 @@ var PSS_FAQ = [
   },
   {
     "q": "Do you scan negatives?",
-    "a": "Yes — 35mm film strip negatives at $0.35 each, with a $50 order minimum. We don't scan 120, 110, or sheet film. For those, see our DIY Tools section: https://amzn.to/493umeB",
+    "a": "Yes — 35mm negatives at $0.45 per individual frame, not per strip, with a $50 order minimum. We don't scan 120, 110, or sheet film. For those, see our DIY Tools section: https://amzn.to/493umeB",
     "k": [
       "scan negatives",
       "negative scanning",
@@ -1199,7 +1199,7 @@ var PSS_FAQ = [
   },
   {
     "q": "Do you have any specials or coupons?",
-    "a": "The standard photo tiers are 1–1,000 at $0.20 each, 1,001–2,000 at $0.18, 2,001 or more at $0.15. Ask Dan about any current offers. The email list shares occasional tips and specials.",
+    "a": "The first 1,000 prints are $0.25 each, the next 1,000 are $0.23 each, and each print over 2,000 is $0.20. For example, 1,000 prints cost $250 and 2,500 cost $580. Ask Dan about any current offers. The email list shares occasional tips and specials.",
     "k": [
       "discount",
       "coupon",
@@ -2498,7 +2498,7 @@ var PSS_SYN = [
   ]
 ];
 var PSS_FALLBACK = {
-  "pricing": "Photo prints: 1–1,000 are $0.20 each; 1,001–2,000 are $0.18; 2,001 or more are $0.15. One rate applies to all photo prints in the order. 35mm slides and 35mm negatives are $0.35 each. The $50 minimum applies to the combined order. Cloud delivery and a second enhanced copy are included; USB is $10.",
+  "pricing": "The first 1,000 prints are $0.25 each, the next 1,000 are $0.23 each, and each print over 2,000 is $0.20. For example, 1,000 prints cost $250 and 2,500 cost $580. 35mm slides and 35mm negative frames are $0.45 each. The $50 minimum applies to the combined order. Cloud delivery is free and printed photos include a second enhanced copy; USB is $10.",
   "services": "Here's what we scan: loose photo prints (up to 8.5 × 11), Polaroids, 35mm slides (any mount), and 35mm negatives (film strips). We can also work from albums for an extra fee. We don't scan 120, 110, or sheet film — see the DIY Tools section for a home scanner. What were you wondering about?",
   "timing": "Most projects take 5–10 days; shipping adds time. Tell Dan any deadline before booking.",
   "pickup": "Local pickup and drop-off are available by appointment in the Hamburg/Buffalo area. Text Dan at 716-713-6537 with your town to confirm availability and any pickup cost before booking.",
@@ -2607,6 +2607,15 @@ var PSS_SUGGEST_BY_CAT = {
     return notice && notice.querySelector('strong').textContent;
   }
   function pssFindAnswer(input) {
+    if (/\b(?:prior|previous|existing|earlier|old|honou?r|already|quoted me)\b/i.test(input) && /\b(?:quotes?|quoted|estimates?)\b/i.test(input)) {
+      return {q:'Existing quote',cat:'pricing',a:'We honor existing quotes. Please share your original quote with Dan if you have questions about what it covers.'};
+    }
+    const media = [/\b(?:photos?|photographs?|pictures?|prints?|polaroids?)\b/i, /\bslides?\b/i, /\b(?:negatives?|frames?|strips?)\b/i].filter(function (pattern) {return pattern.test(input);});
+    if (media.length && /\b(?:how much|prices?|pricing|costs?|discounts?|rates?|charge)\b/i.test(input)
+        && (media.length > 1 || /\d[\d,]*\s+(?:prints?|photos?|pictures?|photographs?|polaroids?)\b/i.test(input))
+        && !/\b(?:albums?|restoration|pickup|shipping|delivery|rush|custom)\b/i.test(input)) {
+      return {q:'Scanning estimate',cat:'pricing',a:PSS_FALLBACK.pricing+' Count individual frames, not strips. For a total, enter all three counts together at https://photoscanningstudio.com/#pricing'};
+    }
     const match = pssRegularAnswer(input);
     const notice = pssOrderNotice();
     if (notice && match && /^(?:What file format do you deliver|Can I send you photos from my phone)\?$/i.test(match.q) && !/\b(?:today|tomorrow|when|order|ship)\b/i.test(input)) return match;

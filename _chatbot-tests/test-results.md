@@ -1,6 +1,6 @@
 # Photo Scanning Studio — Chatbot Test Results
 
-**Generated:** 2026-09-12T01:08:23.590Z
+**Generated:** 2026-12-28T01:15:09.371Z
 **FAQ entries loaded:** 145
 **Total questions tested:** 105
 
@@ -57,27 +57,27 @@
 ### 9. `how much does it cost`
 **Matched:** How much does photo scanning cost? _(category: pricing)_
 
-> Photo prints are tiered: 1–1000 are $0.20 each, 1001–2000 are $0.18 each, 2001 or more are $0.15 each. 35mm slides and 35mm negatives are $0.35 each flat. There's a $50 minimum on any combined order, and photo-print scans include a free enhanced copy.
+> The first 1,000 prints are $0.25 each, the next 1,000 are $0.23 each, and each print over 2,000 is $0.20. For example, 1,000 prints cost $250 and 2,500 cost $580. 35mm slides and 35mm negative frames are $0.45 each flat. There's a $50 minimum on any combined order, and photo-print scans include a free enhanced copy.
 
 ### 10. `what's the price`
 **Matched:** How much does photo scanning cost? _(category: pricing)_
 
-> Photo prints are tiered: 1–1000 are $0.20 each, 1001–2000 are $0.18 each, 2001 or more are $0.15 each. 35mm slides and 35mm negatives are $0.35 each flat. There's a $50 minimum on any combined order, and photo-print scans include a free enhanced copy.
+> The first 1,000 prints are $0.25 each, the next 1,000 are $0.23 each, and each print over 2,000 is $0.20. For example, 1,000 prints cost $250 and 2,500 cost $580. 35mm slides and 35mm negative frames are $0.45 each flat. There's a $50 minimum on any combined order, and photo-print scans include a free enhanced copy.
 
 ### 11. `how much for 100 photos`
-**Matched:** How much does photo scanning cost? _(category: pricing)_
+**Matched:** Scanning estimate _(category: pricing)_
 
-> Photo prints are tiered: 1–1000 are $0.20 each, 1001–2000 are $0.18 each, 2001 or more are $0.15 each. 35mm slides and 35mm negatives are $0.35 each flat. There's a $50 minimum on any combined order, and photo-print scans include a free enhanced copy.
+> The first 1,000 prints are $0.25 each, the next 1,000 are $0.23 each, and each print over 2,000 is $0.20. For example, 1,000 prints cost $250 and 2,500 cost $580. 35mm slides and 35mm negative frames are $0.45 each. The $50 minimum applies to the combined order. Cloud delivery is free and printed photos include a second enhanced copy; USB is $10. Count individual frames, not strips. For a total, enter all three counts together at https://photoscanningstudio.com/#pricing
 
 ### 12. `how much for slides`
 **Matched:** How much for 35mm slides? _(category: pricing)_
 
-> 35mm slides are $0.35 each, whether they're cardboard or plastic mounted. We don't scan 120, 110, or sheet film — only 35mm. The $50 order minimum applies.
+> 35mm slides are $0.45 each, whether they're cardboard or plastic mounted. We don't scan 120, 110, or sheet film — only 35mm. The $50 order minimum applies.
 
 ### 13. `price for negatives`
 **Matched:** How much for negatives? _(category: pricing)_
 
-> 35mm negatives (film strips) are $0.35 each. We only do 35mm — not 120, 110, or sheet film. The $50 order minimum applies.
+> Each individual picture on a 35mm negative strip is $0.45. Count frames, not strips. We only do 35mm — not 120, 110, or sheet film. The $50 order minimum applies.
 
 ### 14. `do you have any discounts`
 **Matched:** Do you have bulk discounts? _(category: pricing)_
@@ -92,12 +92,12 @@
 ### 16. `cost for a usb`
 **Matched:** What does USB delivery cost? _(category: pricing)_
 
-> USB delivery is $20 (we provide the drive). You can also bring your own USB and we'll load it for free. Cloud delivery is always free.
+> USB delivery is $10 (we provide the drive). You can also bring your own USB and we'll load it for free. Cloud delivery is always free.
 
 ### 17. `are there any hidden fees`
 **Matched:** Are there hidden fees? _(category: pricing)_
 
-> Photo prints: 1–1,000 are $0.20 each; 1,001–2,000 are $0.18; 2,001 or more are $0.15. One rate applies to all photo prints in the order. 35mm slides and 35mm negatives are $0.35 each. The $50 minimum applies to the combined order. Cloud delivery and a second enhanced copy are included; USB is $20. Album work, pickup, and shipping are confirmed separately before work begins.
+> The first 1,000 prints are $0.25 each, the next 1,000 are $0.23 each, and each print over 2,000 is $0.20. For example, 1,000 prints cost $250 and 2,500 cost $580. 35mm slides and 35mm negative frames are $0.45 each. The $50 minimum applies to the combined order. Cloud delivery is free and printed photos include a second enhanced copy; USB is $10. Album work, pickup, and shipping are confirmed separately before work begins.
 
 ### 18. `how much for an album`
 **Matched:** How much for an album? _(category: pricing)_
@@ -137,7 +137,7 @@
 ### 25. `can you scan 35mm slides`
 **Matched:** Do you scan slides? _(category: services)_
 
-> Yes! 35mm slides (cardboard or plastic mounted) at $0.35 each, with a $50 order minimum. We don't scan 120, 110, or sheet film — only 35mm.
+> Yes! 35mm slides (cardboard or plastic mounted) at $0.45 each, with a $50 order minimum. We don't scan 120, 110, or sheet film — only 35mm.
 
 ### 26. `do you scan 120 film`
 **Matched:** Do you scan 120 film? _(category: services)_
@@ -357,7 +357,7 @@
 ### 69. `external hard drive option`
 **Matched:** Can you put my photos on an external hard drive? _(category: delivery)_
 
-> Free cloud delivery and optional $20 USB delivery are available. If you want to use your own drive, ask Dan to confirm compatibility and arrangements.
+> Free cloud delivery and optional $10 USB delivery are available. If you want to use your own drive, ask Dan to confirm compatibility and arrangements.
 
 ### 70. `do you make slideshows`
 **Matched:** Do you make slideshows? _(category: slideshow)_
@@ -512,7 +512,7 @@
 ### 103. `hw much`
 **Matched:** How much does photo scanning cost? _(category: pricing)_
 
-> Photo prints are tiered: 1–1000 are $0.20 each, 1001–2000 are $0.18 each, 2001 or more are $0.15 each. 35mm slides and 35mm negatives are $0.35 each flat. There's a $50 minimum on any combined order, and photo-print scans include a free enhanced copy.
+> The first 1,000 prints are $0.25 each, the next 1,000 are $0.23 each, and each print over 2,000 is $0.20. For example, 1,000 prints cost $250 and 2,500 cost $580. 35mm slides and 35mm negative frames are $0.45 each flat. There's a $50 minimum on any combined order, and photo-print scans include a free enhanced copy.
 
 ### 104. `wat dpi`
 **Matched:** What resolution do you scan at? _(category: quality)_

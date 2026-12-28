@@ -37,6 +37,7 @@ const chatbotCore = html.substring(startIdx, endIdx);
 let pssFindAnswer, PSS_FAQ;
 try {
   const factory = new Function(`
+    const document = {querySelector: () => null};
     ${chatbotCore}
     return { pssFindAnswer: pssFindAnswer, PSS_FAQ: PSS_FAQ };
   `);
