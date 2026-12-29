@@ -211,7 +211,7 @@ var PSS_FAQ = [
   },
   {
     "q": "Do you scan negatives?",
-    "a": "Yes — 35mm negatives at $0.45 per individual frame, not per strip, with a $50 order minimum. We don't scan 120, 110, or sheet film. For those, see our DIY Tools section: https://amzn.to/493umeB",
+    "a": "Yes — 35mm negatives at $0.45 per individual frame, not per strip, with a $50 order minimum. We don't scan 120, 110, or sheet film. For those, see our DIY Tools section: https://www.amazon.com/dp/B0FHDDP3P2?tag=photoscanningstudio-20",
     "k": [
       "scan negatives",
       "negative scanning",
@@ -225,7 +225,7 @@ var PSS_FAQ = [
   },
   {
     "q": "Do you scan 120 film?",
-    "a": "We do not scan 120, 110, or sheet film. Our film service covers 35mm slides and 35mm film-strip negatives. If you explore a DIY scanner, check its specifications for your exact format: https://amzn.to/493umeB (affiliate link).",
+    "a": "We do not scan 120, 110, or sheet film. Our film service covers 35mm slides and 35mm film-strip negatives. If you explore a DIY scanner, check its specifications for your exact format: https://www.amazon.com/dp/B0FHDDP3P2?tag=photoscanningstudio-20 (affiliate link).",
     "k": [
       "120",
       "120 film",
@@ -243,7 +243,7 @@ var PSS_FAQ = [
   },
   {
     "q": "Do you scan 110 film?",
-    "a": "No, we only do 35mm. For 110 (instamatic) film, here's a home scanner that handles multiple formats: https://amzn.to/493umeB (affiliate link).",
+    "a": "No, we only do 35mm. For 110 (instamatic) film, here's a home scanner that handles multiple formats: https://www.amazon.com/dp/B0FHDDP3P2?tag=photoscanningstudio-20 (affiliate link).",
     "k": [
       "110",
       "110 film",
@@ -254,7 +254,7 @@ var PSS_FAQ = [
   },
   {
     "q": "Do you scan sheet film?",
-    "a": "No, we only do 35mm in-house. For 4x5, 8x10, or other large-format sheet film, you'd want a specialty lab or a home scanner: https://amzn.to/493umeB",
+    "a": "No, we only do 35mm in-house. For 4x5, 8x10, or other large-format sheet film, you'd want a specialty lab or a home scanner: https://www.amazon.com/dp/B0FHDDP3P2?tag=photoscanningstudio-20",
     "k": [
       "sheet film",
       "4x5",
@@ -353,7 +353,7 @@ var PSS_FAQ = [
   },
   {
     "q": "Do you scan VHS or video tapes?",
-    "a": "Not in-house. Two recommendations: If you have a working VCR, this USB capture device handles VHS at home: https://amzn.to/3MxCSda. If you don't have a VCR or have a lot of tapes, this mail-in transfer service handles VHS, Hi8, Video8, 8mm, VHS-C, and MiniDV: https://amzn.to/48z8PdG",
+    "a": "Not in-house. Two recommendations: If you have a working VCR, this USB capture device handles VHS at home: https://www.amazon.com/dp/B0C2H3Y9KB?tag=photoscanningstudio-20. If you don't have a VCR or have a lot of tapes, this mail-in transfer service handles VHS, Hi8, Video8, 8mm, VHS-C, and MiniDV: https://www.amazon.com/dp/B07VRYL9K9?tag=photoscanningstudio-20",
     "k": [
       "vhs",
       "videotape",
@@ -2508,7 +2508,7 @@ var PSS_FALLBACK = {
   "delivery": "Two options, fine to combine: free cloud delivery (private link, active about a month) or $10 USB drive. You can also bring your own USB and we'll load it for free.",
   "slideshow": "We do custom slideshows — birthdays, memorials, anniversaries, military tributes, weddings, retirements. Each one is quoted individually. Text Dan at 716-713-6537 with the occasion and a rough photo count.",
   "payment": "We accept cash, major credit/debit cards, PayPal, Venmo, and Zelle. Payment is after scanning, before mail-in shipments go back.",
-  "video": "We don't do video tapes in-house, but two options: a home USB capture device (https://amzn.to/3MxCSda) or a mail-in transfer service (https://amzn.to/48z8PdG) that handles VHS, Hi8, Video8, 8mm, VHS-C, and MiniDV.",
+  "video": "We don't do video tapes in-house, but two options: a home USB capture device (https://www.amazon.com/dp/B0C2H3Y9KB?tag=photoscanningstudio-20) or a mail-in transfer service (https://www.amazon.com/dp/B07VRYL9K9?tag=photoscanningstudio-20) that handles VHS, Hi8, Video8, 8mm, VHS-C, and MiniDV.",
   "trust": "Your photos are safe — Dan personally handles each project from drop-off to delivery, and originals always come back to you. Local projects are handled by appointment at the Hamburg home studio.",
   "about": "Photo Scanning Studio is run by Dan Herlehy out of Hamburg, NY — local to Buffalo and Western New York, with mail-in service nationwide. One careful set of hands on every project.",
   "contact": "Text or call Dan at 716-713-6537 or use the homepage quote form.",
@@ -2845,7 +2845,7 @@ var PSS_SUGGEST_BY_CAT = {
         const link = document.createElement('a');
         link.textContent = value;
         link.href = value === '716-713-6537' ? 'sms:+17167136537' : value.includes('@') ? 'mailto:'+value : value;
-        if (value.startsWith('http')) { link.target='_blank'; link.rel='noopener sponsored'; }
+        if (value.startsWith('http')) { link.target='_blank'; link.rel=(value.indexOf('amazon.com/')!==-1)?'nofollow sponsored noopener':'noopener sponsored'; }
         el.appendChild(link);
         el.appendChild(document.createTextNode(token.slice(value.length)));
         cursor = match.index + token.length;

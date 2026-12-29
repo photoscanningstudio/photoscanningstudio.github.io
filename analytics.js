@@ -54,7 +54,7 @@
     var el = event.target.closest ? event.target.closest('a,button') : null;
     if (!el) return;
     var href = el.getAttribute('href') || '';
-    if (href.indexOf('amzn.to/') !== -1) {
+    if (href.indexOf('amzn.to/') !== -1 || (href.indexOf('amazon.com/') !== -1 && href.indexOf('tag=') !== -1)) {
       window.pssTrack('affiliate_click', {event_category:'Affiliate',event_label:el.textContent.trim()}, {gaName:'click'});
       return;
     }
